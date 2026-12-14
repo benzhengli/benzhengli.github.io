@@ -21,7 +21,7 @@ document.write("<\/div>");
 document.write("<div style=\"margin-bottom: 10px;\">");
 document.write("<b>Contact info:<\/b><br>");
 document.write("Wuhan, Hubei, China. <br>");
-document.write("Office: Room 306, Math. Building<br>");
+document.write("Office: Room B237, Building 6<br>");
 document.write("E-mail: mathlibz@ccnu.edu.cn, lbz1604179601@126.com");
 document.write("<\/div>");
 
